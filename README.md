@@ -4,9 +4,9 @@
 
 # Funniest One-Line Excuse for Forgetting to Reply
 
-> I read your text in the notification preview, answered it perfectly in my head, then spent three days mildly annoyed that you hadn't replied to a message I never sent.
+> Sorry, I opened your text to reply properly, got distracted choosing the perfect emoji, and three days later my dignity said it's too late to send 'haha'.
 
-167 characters, one line, standalone — no context needed. The excuse is specific (read in the notification preview, answered mentally), relatable (everyone has sent that imaginary reply), and the punchline lands last: three days of being mildly annoyed at the other person for not replying to a message that was never sent.
+154 characters, one line, standalone — no context needed. The excuse is specific (opened it to reply properly, then got lost choosing the perfect emoji), relatable (everyone has overthought a one-word reply), and the punchline lands last: after three days, dignity itself rules it too late to send 'haha'.
 
 ## Run
 
